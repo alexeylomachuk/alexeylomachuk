@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+- 🌱 I’m currently learning HTML and CSS.
 <!--
 **alexeylomachuk/alexeylomachuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
